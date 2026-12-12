@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cloud Website</title>
+</head>
+<body>
+    <h1>Welcome to My Cloud Website</h1>
+    <p>This website is hosted using GitHub Pages.</p>
+    <p>Student Name: Enter your name</p>
+    <p>Course: Cloud Computing</p>
+</body>
+</html>
